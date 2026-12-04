@@ -15,10 +15,10 @@
                 "schema": {
                   "type": "object",
                   "required": [
-                    "expires_at"
+                    "expiresAt"
                   ],
                   "properties": {
-                    "expires_at": {
+                    "expiresAt": {
                       "type": "string",
                       "format": "date-time"
                     }

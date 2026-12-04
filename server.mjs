@@ -6,5 +6,5 @@ createServer((request, response) => {
     return;
   }
   response.writeHead(200, { 'Content-Type': 'application/json' });
-  response.end(JSON.stringify({ expires_at: '2030-01-01T00:00:00Z' }));
+  response.end(JSON.stringify({ expiresAt: '2030-01-01T00:00:00Z' }));
 }).listen(3000, '127.0.0.1');
